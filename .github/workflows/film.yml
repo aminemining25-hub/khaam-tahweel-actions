@@ -1,0 +1,67 @@
+name: film
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PLAN: "مشاريع/كيف الفانوس يتحول إلى إشارة مرور/الخطة.json"
+  BUILD: ".claude/skills/khaam-tahweel/scripts/build.mjs"
+
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: System deps (ffmpeg + Chromium libs)
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
+            ffmpeg \
+            libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 \
+            libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+            libgbm1 libpango-1.0-0 libcairo2 libasound2t64 libxshmfence1 \
+            fonts-dejavu-core >/dev/null
+          ffmpeg -version | head -1
+          node -v
+
+      - name: Install check
+        run: node .claude/skills/khaam-tahweel/scripts/install.mjs
+
+      - name: Render browser (HyperFrames Chrome)
+        run: npx --yes hyperframes@0.8.225 browser ensure
+
+      - name: Length (no render)
+        run: node "$BUILD" time "$PLAN"
+
+      - name: Board (one still per stage)
+        run: node "$BUILD" board "$PLAN"
+
+      - name: Film (silent test, no voice)
+        run: node "$BUILD" film "$PLAN" --no-voice
+
+      - name: Report
+        if: always()
+        run: |
+          ls -la "جاهز"/*/ 2>/dev/null || true
+          cat "جاهز"/*/"فحص"/تقرير.json 2>/dev/null || true
+
+      - name: Upload film
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: film
+          path: |
+            جاهز/**
+            مشاريع/*/اللوحة.jpg
+          if-no-files-found: warn

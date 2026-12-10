@@ -1,0 +1,224 @@
+{
+ "title": "كيف الفانوس يتحول إلى إشارة مرور؟",
+ "dialect": "سعودي",
+ "length": "قصير",
+ "voice": "designed",
+ "music": false,
+ "hook": [
+  [
+   { "t": "كيف الفانوس يتحول" }
+  ],
+  [
+   { "t": "إلى" },
+   { "t": "إشارة مرور؟", "y": true }
+  ]
+ ],
+ "places": [
+  { "id": "road", "place": "street" },
+  { "id": "night", "place": "street", "tone": "night" }
+ ],
+ "parts": {
+  "pole": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [[0, 0], [0, -460]],
+   "r": 16,
+   "mat": "dark",
+   "collars": false,
+   "z": 2
+  },
+  "lantern": {
+   "kind": "light",
+   "x": 0,
+   "y": -460,
+   "w": 92,
+   "color": "yellow",
+   "z": 5,
+   "state": { "on": 1 }
+  },
+  "panel": {
+   "kind": "panel",
+   "x": 0,
+   "y": -300,
+   "w": 150,
+   "h": 110,
+   "mat": "dark",
+   "z": 5
+  },
+  "sw": {
+   "kind": "switch",
+   "x": 98,
+   "y": -330,
+   "w": 46,
+   "z": 6,
+   "state": { "on": 0 }
+  },
+  "battery": {
+   "kind": "battery",
+   "x": 118,
+   "y": -150,
+   "w": 100,
+   "h": 80,
+   "z": 6
+  },
+  "housing": {
+   "kind": "frame",
+   "x": 0,
+   "y": -460,
+   "w": 210,
+   "h": 260,
+   "mat": "dark",
+   "z": 3
+  },
+  "red": {
+   "kind": "light",
+   "x": 0,
+   "y": -510,
+   "w": 62,
+   "color": "red",
+   "z": 4,
+   "state": { "on": 0 }
+  },
+  "amber": {
+   "kind": "light",
+   "x": 0,
+   "y": -590,
+   "w": 62,
+   "color": "yellow",
+   "z": 4,
+   "state": { "on": 0 }
+  },
+  "green": {
+   "kind": "light",
+   "x": 0,
+   "y": -670,
+   "w": 62,
+   "color": "green",
+   "z": 4,
+   "state": { "on": 0 }
+  }
+ },
+ "stages": [
+  {
+   "name": "الفانوس",
+   "place": "road",
+   "say": "هذا فانوس قديم على عمود. يشتغل بالزيت، ويضوي لون واحد بس. يعني كل السيارات توقف، وكلها تمشي، وما فيه نظام.",
+   "frame0": { "ids": ["pole", "lantern"], "pad": 1.1 },
+   "events": [
+    { "at": 0, "part": "lantern", "set": { "on": 1 }, "dur": 0, "sound": null, "noCam": true },
+    { "word": "ويضوي", "part": "lantern", "set": { "on": 0.75 }, "dur": 1.2, "sound": null, "cam": { "ids": ["lantern", "pole"], "pad": 1.5 } }
+   ]
+  },
+  {
+   "name": "البطارية",
+   "place": "road",
+   "say": "نحتاج طاقة تشغله بدون زيت، فنركب بطارية صغيرة تحت العمود.",
+   "events": [
+    { "word": "بطارية", "part": "battery", "in": "drop", "h": 520 },
+    { "word": "طاقة", "part": "battery", "set": { "level": 1 }, "dur": 0.8, "sound": "click", "noCam": true }
+   ]
+  },
+  {
+   "name": "المفتاح",
+   "place": "road",
+   "say": "ونحتاج مفتاح نطفي ونشعل منه. نضغط المفتاح، والليت يشتغل.",
+   "events": [
+    { "word": "مفتاح", "part": "sw", "in": "pop" },
+    { "word": "نضغط", "part": "sw", "set": { "press": 1 }, "dur": 0.2, "sound": "click", "noCam": true },
+    { "word": "يشتغل", "part": "sw", "set": { "on": 1 }, "dur": 0.2, "sound": null, "noCam": true },
+    { "word": "يشتغل", "part": "lantern", "set": { "on": 1 }, "dur": 0.3, "sound": null, "cam": { "ids": ["lantern", "sw"], "pad": 1.3 } }
+   ]
+  },
+  {
+   "name": "صندوق التحكم",
+   "place": "road",
+   "say": "بس لون واحد ما يكفي. نحتاج صندوق تحكم يوزع الكهرباء على اكثر من ليت.",
+   "events": [
+    { "word": "صندوق", "part": "panel", "in": "drop", "h": 400 },
+    { "word": "الكهرباء", "part": "panel", "set": { "on": 1 }, "dur": 0.4, "sound": "click", "cam": { "ids": ["panel", "sw", "battery"], "pad": 1.4 } }
+   ]
+  },
+  {
+   "name": "الهيكل",
+   "place": "road",
+   "say": "نكبر الفانوس، ويصير هيكل معدني يحمل اكثر من ليت على نفس العمود.",
+   "events": [
+    { "word": "نكبر", "part": "lantern", "out": "fade" },
+    { "word": "هيكل", "part": "housing", "in": "drop", "h": 700, "shake": 2, "cam": { "ids": ["housing", "pole"], "pad": 1.25 } }
+   ]
+  },
+  {
+   "name": "الليتات الثلاثة",
+   "place": "road",
+   "say": "ونركب ثلاثة ليتات داخل الهيكل: أحمر يوقف، وأصفر ينبه، وأخضر يمشي.",
+   "events": [
+    { "word": "أحمر", "part": "red", "in": "pop", "cam": { "ids": ["housing", "red"], "pad": 1.4 } },
+    { "word": "أحمر", "part": "red", "set": { "on": 1 }, "dur": 0.25, "sound": null, "noCam": true },
+    { "word": "وأصفر", "part": "amber", "in": "pop", "noCam": true },
+    { "word": "وأصفر", "part": "red", "set": { "on": 0 }, "dur": 0.2, "sound": null, "noCam": true },
+    { "word": "وأصفر", "part": "amber", "set": { "on": 1 }, "dur": 0.25, "sound": "click", "noCam": true },
+    { "word": "وأخضر", "part": "green", "in": "pop", "noCam": true },
+    { "word": "وأخضر", "part": "amber", "set": { "on": 0 }, "dur": 0.2, "sound": null, "noCam": true },
+    { "word": "وأخضر", "part": "green", "set": { "on": 1 }, "dur": 0.25, "sound": "click", "noCam": true },
+    { "word": "يمشي", "part": "green", "set": { "on": 1 }, "dur": 0.3, "sound": null, "cam": { "ids": ["housing", "red", "amber", "green"], "pad": 1.35 } }
+   ]
+  },
+  {
+   "name": "الإشارة كاملة",
+   "place": "night",
+   "say": "وهذي إشارة مرور كاملة: تشتغل الليل والنهار، وتنظم آلاف السيارات كل يوم.",
+   "events": [
+    { "at": 0, "part": "green", "set": { "on": 0 }, "dur": 0, "sound": null, "noCam": true },
+    { "at": 0, "part": "red", "set": { "on": 1 }, "dur": 0, "sound": null, "noCam": true },
+    { "at": 0, "part": "panel", "set": { "on": 1 }, "dur": 0, "sound": null, "noCam": true },
+    { "word": "تشتغل", "part": "red", "set": { "on": 0 }, "dur": 0.2, "sound": null, "noCam": true },
+    { "word": "تشتغل", "part": "green", "set": { "on": 1 }, "dur": 0.25, "sound": "click", "noCam": true },
+    { "word": "كاملة", "cam": "all", "pad": 1.06 }
+   ]
+  }
+ ],
+ "fact": {
+  "say": "تدري إن اول إشارة مرور كهربائية اشتغلت سنة الف وتسعمية واربعة عشر في مدينة كليفلاند؟",
+  "card": {
+   "lines": [
+    [{ "t": "تدري؟" }],
+    [{ "t": "سنة ١٩١٤", "y": true }],
+    [{ "t": "اول إشارة كهربائية في كليفلاند" }]
+   ],
+   "value": 1914,
+   "from": 1868,
+   "max": 2020,
+   "unit": "سنة"
+  },
+  "text": "تدري؟ اول إشارة مرور كهربائية اشتغلت سنة ١٩١٤ في كليفلاند",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Traffic_light",
+   "https://www.britannica.com/technology/traffic-light"
+  ]
+ },
+ "question": {
+  "say": "وش تبينا نحوّل الجاي؟",
+  "lines": [
+   [{ "t": "وش تبينا" }],
+   [{ "t": "نحوّل الجاي؟", "y": true }]
+  ],
+  "frame": "all",
+  "pad": 1.06
+ },
+ "pinned": "وش تبينا نحوّل الجاي؟",
+ "description": [
+  "من فانوس زيت، لين إشارة مرور تنظم آلاف السيارات",
+  "كل قطعة تنضاف عشان تحل مشكلة اللي قبلها"
+ ],
+ "cover": {
+  "stage": 7,
+  "u": 0.9,
+  "words": [
+   { "t": "من فانوس" },
+   { "t": "لإشارة مرور", "y": true }
+  ],
+  "y": 0.11,
+  "rect": [0.04, 0.28, 0.96, 0.84]
+ }
+}

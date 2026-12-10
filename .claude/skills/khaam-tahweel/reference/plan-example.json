@@ -1,0 +1,1445 @@
+{
+ "title": "كيف الدلة تتحول إلى مكينة قهوة؟",
+ "dialect": "سعودي",
+ "length": "قصير",
+ "voice": "designed",
+ "music": true,
+ "hook": [
+  [
+   {
+    "t": "كيف الدلة تتحول"
+   }
+  ],
+  [
+   {
+    "t": "إلى"
+   },
+   {
+    "t": "مكينة قهوة؟",
+    "y": true
+   }
+  ]
+ ],
+ "places": [
+  {
+   "id": "camp",
+   "place": "desert"
+  },
+  {
+   "id": "majlis",
+   "place": "majlis",
+   "shift": {
+    "dallah": [
+     -680,
+     58
+    ]
+   },
+   "hide": [
+    "cap",
+    "valve",
+    "coals",
+    "pipe2"
+   ],
+   "pad": 1.04,
+   "opts": {
+    "windowX": 760,
+    "cushions": [
+     -1500,
+     -980
+    ],
+    "carpet": [
+     -1600,
+     1600
+    ],
+    "carpetD": 480
+   }
+  }
+ ],
+ "parts": {
+  "coals": {
+   "kind": "coals",
+   "x": 170,
+   "y": 0,
+   "w": 300,
+   "z": 1,
+   "state": {
+    "heat": 0.8
+   }
+  },
+  "dallah": {
+   "kind": "dallah",
+   "x": 170,
+   "y": -58,
+   "w": 260,
+   "z": 3,
+   "flip": true,
+   "state": {
+    "open": 1,
+    "level": 0.72,
+    "boil": 0.45,
+    "steam": 0.7,
+    "heat": 0.8
+   }
+  },
+  "thermo": {
+   "kind": "thermo",
+   "x": 445,
+   "y": 0,
+   "w": 56,
+   "h": 300,
+   "z": 4,
+   "max": 120,
+   "state": {
+    "value": 20
+   }
+  },
+  "cap": {
+   "kind": "cap",
+   "x": 170,
+   "y": -366,
+   "w": 168,
+   "h": 62,
+   "z": 4
+  },
+  "gauge": {
+   "kind": "gauge",
+   "x": 128,
+   "y": -444,
+   "w": 120,
+   "stem": 26,
+   "max": 12,
+   "z": 9,
+   "state": {
+    "value": 1
+   }
+  },
+  "valve": {
+   "kind": "valve",
+   "safety": true,
+   "x": 218,
+   "y": -444,
+   "w": 46,
+   "z": 5
+  },
+  "tank": {
+   "kind": "tank",
+   "x": -390,
+   "y": 0,
+   "w": 170,
+   "h": 500,
+   "z": 2,
+   "state": {
+    "level": 0.78
+   }
+  },
+  "pump": {
+   "kind": "pump",
+   "x": -130,
+   "y": 0,
+   "w": 220,
+   "h": 160,
+   "z": 2,
+   "flip": true
+  },
+  "pipe1": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     -305,
+     -80
+    ],
+    [
+     -238,
+     -80
+    ]
+   ],
+   "r": 14,
+   "mat": "copper",
+   "z": 1
+  },
+  "pipe2": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     -205,
+     -150
+    ],
+    [
+     -205,
+     -250
+    ],
+    [
+     -30,
+     -250
+    ],
+    [
+     -30,
+     -112
+    ],
+    [
+     52,
+     -112
+    ]
+   ],
+   "r": 14,
+   "mat": "copper",
+   "z": 1
+  },
+  "pipe3": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     -205,
+     -150
+    ],
+    [
+     -205,
+     -614
+    ],
+    [
+     36,
+     -614
+    ]
+   ],
+   "r": 14,
+   "mat": "copper",
+   "z": 1
+  },
+  "boiler": {
+   "kind": "boiler",
+   "x": 170,
+   "y": 0,
+   "w": 250,
+   "h": 340,
+   "legs": 420,
+   "z": 3,
+   "state": {
+    "open": 0,
+    "level": 0.8,
+    "heat": 0
+   }
+  },
+  "group": {
+   "kind": "group",
+   "x": 170,
+   "y": -330,
+   "w": 150,
+   "h": 92,
+   "z": 6
+  },
+  "portafilter": {
+   "kind": "portafilter",
+   "x": 470,
+   "y": -40,
+   "w": 130,
+   "h": 56,
+   "handle": 150,
+   "to": 230,
+   "z": 7
+  },
+  "tamper": {
+   "kind": "tamper",
+   "x": 470,
+   "y": -112,
+   "w": 100,
+   "travel": 26,
+   "z": 8
+  },
+  "tray": {
+   "kind": "tray",
+   "x": 170,
+   "y": 0,
+   "w": 250,
+   "z": 6
+  },
+  "cup": {
+   "kind": "cup",
+   "x": 170,
+   "y": -34,
+   "w": 84,
+   "h": 80,
+   "z": 7,
+   "state": {
+    "level": 0
+   }
+  },
+  "wand": {
+   "kind": "wand",
+   "x": 292,
+   "y": -432,
+   "h": 330,
+   "z": 8,
+   "state": {
+    "angle": 26
+   }
+  },
+  "jug": {
+   "kind": "jug",
+   "x": 452,
+   "y": 0,
+   "w": 140,
+   "h": 170,
+   "z": 7,
+   "state": {
+    "open": 1,
+    "level": 0.5
+   }
+  },
+  "shell": {
+   "kind": "shell",
+   "x": 0,
+   "y": 0,
+   "rect": [
+    -490,
+    -840,
+    430,
+    0
+   ],
+   "split": -60,
+   "window": [
+    52,
+    -752,
+    288,
+    -440
+   ],
+   "z": 5,
+   "cam": false,
+   "state": {
+    "close": 0
+   },
+   "badgeAt": [
+    -280,
+    -700
+   ]
+  }
+ },
+ "stages": [
+  {
+   "name": "الدلة على الجمر",
+   "place": "camp",
+   "say": "دلّة على الجمر، والموية فيها تغلي. توصل حرارتها مية درجة، والبخار يهرب من البزبوز. طيب، لو حبسناه؟",
+   "frame0": {
+    "ids": [
+     "dallah",
+     "coals"
+    ],
+    "pad": 1.08,
+    "rect": [
+     0.05,
+     0.22,
+     0.95,
+     0.7
+    ]
+   },
+   "events": [
+    {
+     "word": "الجمر",
+     "part": "coals",
+     "set": {
+      "heat": 1
+     },
+     "dur": 0.6,
+     "sound": "fire",
+     "cam": {
+      "ids": [
+       "coals",
+       "dallah"
+      ],
+      "pad": 1.1,
+      "lead": 0.2
+     }
+    },
+    {
+     "word": "تغلي",
+     "part": "dallah",
+     "set": {
+      "boil": 1
+     },
+     "dur": 0.8
+    },
+    {
+     "word": "مية",
+     "part": "thermo",
+     "in": "drop",
+     "h": 700,
+     "cam": {
+      "ids": [
+       "thermo",
+       "dallah",
+       "coals"
+      ],
+      "pad": 1.12
+     }
+    },
+    {
+     "word": "مية",
+     "part": "thermo",
+     "set": {
+      "value": 100
+     },
+     "dur": 1.6,
+     "sound": null,
+     "hud": {
+      "icon": "temp",
+      "from": 20,
+      "to": 100,
+      "unit": "درجة"
+     },
+     "noCam": true
+    },
+    {
+     "word": "والبخار",
+     "part": "dallah",
+     "set": {
+      "steam": 1.5
+     },
+     "dur": 0.6,
+     "sound": "steam",
+     "cam": {
+      "ids": [
+       "dallah"
+      ],
+      "pad": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "name": "نسكر الغطا",
+   "place": "camp",
+   "say": "نشيل الغطا، ونركّب غطا بسنون، ونسدّ البزبوز، ونحط عدّاد ضغط. البخار ما له مخرج، فالعدّاد يرتفع، لين يفتح صمّام الأمان ويصفّر.",
+   "events": [
+    {
+     "word": "نشيل",
+     "part": "dallah",
+     "set": {
+      "lidOff": 1
+     },
+     "dur": 0.5,
+     "sound": "pop",
+     "cam": {
+      "ids": [
+       "dallah"
+      ],
+      "pad": 1.35
+     }
+    },
+    {
+     "word": "بسنون",
+     "part": "cap",
+     "in": "screw"
+    },
+    {
+     "word": "ونسد",
+     "part": "dallah",
+     "set": {
+      "plug": 1,
+      "steam": 0
+     },
+     "dur": 0.3,
+     "sound": "click",
+     "noCam": true
+    },
+    {
+     "word": "عداد",
+     "part": "gauge",
+     "in": "drop",
+     "h": 520,
+     "with": [
+      "dallah"
+     ]
+    },
+    {
+     "word": "فالعداد",
+     "part": "gauge",
+     "set": {
+      "value": 3,
+      "live": 1
+     },
+     "dur": 1.6,
+     "sound": null,
+     "hud": {
+      "icon": "gauge",
+      "from": 1,
+      "to": 3,
+      "unit": "بار"
+     },
+     "cam": {
+      "ids": [
+       "gauge",
+       "cap"
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "word": "صمام",
+     "part": "valve",
+     "in": "pop"
+    },
+    {
+     "word": "ويصفر",
+     "part": "valve",
+     "set": {
+      "hiss": 1
+     },
+     "dur": 0.2,
+     "sound": "hiss"
+    },
+    {
+     "word": "ويصفر",
+     "part": "valve",
+     "set": {
+      "hiss": 0
+     },
+     "dur": 0.4,
+     "after": 1.6,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "مضخة",
+   "place": "camp",
+   "say": "بس البخار لحاله ما يكفي. نجيب خزّان موية، ومضخّة كهربا، ونوصّلها بمواسير. المضخّة تدزّ الموية بقوة، والعدّاد يوصل تسعة بار.",
+   "events": [
+    {
+     "word": "خزان",
+     "part": "tank",
+     "in": "drop",
+     "h": 900,
+     "shake": 3,
+     "with": [
+      "dallah",
+      "coals",
+      "thermo"
+     ]
+    },
+    {
+     "word": "ومضخة",
+     "part": "pump",
+     "in": "drop",
+     "h": 900,
+     "shake": 3,
+     "with": [
+      "tank",
+      "dallah",
+      "thermo"
+     ]
+    },
+    {
+     "word": "بمواسير",
+     "part": "pipe1",
+     "in": "draw",
+     "pre": 0.5,
+     "cam": {
+      "ids": [
+       "tank",
+       "pump",
+       "dallah"
+      ],
+      "pad": 1.1
+     }
+    },
+    {
+     "word": "بمواسير",
+     "part": "pipe2",
+     "in": "draw",
+     "pre": 1.0,
+     "sound": null
+    },
+    {
+     "word": "تدز",
+     "part": "pump",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.5,
+     "cam": {
+      "ids": [
+       "pump",
+       "pipe1",
+       "tank"
+      ],
+      "pad": 1.3
+     }
+    },
+    {
+     "word": "تدز",
+     "part": "pipe1",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.5,
+     "sound": null
+    },
+    {
+     "word": "تدز",
+     "part": "pipe2",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.5,
+     "sound": null
+    },
+    {
+     "word": "تدز",
+     "part": "tank",
+     "set": {
+      "level": 0.6
+     },
+     "dur": 6,
+     "ease": "linear",
+     "sound": null
+    },
+    {
+     "word": "تسعة",
+     "part": "gauge",
+     "set": {
+      "value": 9
+     },
+     "dur": 1.4,
+     "sound": null,
+     "hud": {
+      "icon": "gauge",
+      "from": 3,
+      "to": 9,
+      "unit": "بار"
+     },
+     "cam": {
+      "ids": [
+       "gauge",
+       "cap"
+      ],
+      "pad": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "غلاية بسخان",
+   "place": "camp",
+   "say": "بس انتبه، الموية اللي تغلي تحرق القهوة! فنبدّل الدلّة بغلّاية فيها سخّان، يثبّت الحرارة على حوالي ثلاث وتسعين درجة.",
+   "events": [
+    {
+     "word": "تحرق",
+     "part": "dallah",
+     "set": {
+      "boil": 1.4
+     },
+     "dur": 0.4,
+     "sound": "boil",
+     "cam": {
+      "ids": [
+       "dallah"
+      ],
+      "pad": 1.4
+     }
+    },
+    {
+     "word": "فنبدل",
+     "part": "dallah",
+     "to": [
+      1300,
+      -58
+     ],
+     "dur": 0.7,
+     "sound": "slide",
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "cap",
+     "to": [
+      1300,
+      -366
+     ],
+     "dur": 0.7,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "valve",
+     "to": [
+      1348,
+      -444
+     ],
+     "dur": 0.7,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "coals",
+     "out": "fade",
+     "dur": 0.5,
+     "sound": null
+    },
+    {
+     "word": "فنبدل",
+     "part": "pipe2",
+     "out": "undraw",
+     "dur": 0.4,
+     "sound": null
+    },
+    {
+     "word": "فنبدل",
+     "part": "pump",
+     "set": {
+      "spin": 0
+     },
+     "dur": 0.5,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "pipe1",
+     "set": {
+      "flow": 0
+     },
+     "dur": 0.4,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "gauge",
+     "set": {
+      "value": 1,
+      "live": 0
+     },
+     "dur": 0.6,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "بغلاية",
+     "part": "boiler",
+     "in": "drop",
+     "h": 1100,
+     "shake": 5,
+     "cam": {
+      "ids": [
+       "boiler",
+       "pump",
+       "tank"
+      ],
+      "pad": 1.12,
+      "lead": 0.6
+     }
+    },
+    {
+     "word": "فنبدل",
+     "part": "pipe3",
+     "in": "draw",
+     "pre": 0.9,
+     "key": false,
+     "cam": {
+      "ids": [
+       "pump",
+       "tank",
+       "pipe3",
+       "gauge"
+      ],
+      "pad": 1.15,
+      "lead": 0.05,
+      "dur": 0.9
+     }
+    },
+    {
+     "word": "فيها",
+     "part": "boiler",
+     "set": {
+      "open": 1
+     },
+     "dur": 0.6,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "فنبدل",
+     "part": "gauge",
+     "to": [
+      -80,
+      -628
+     ],
+     "dur": 0.8,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "سخان",
+     "part": "boiler",
+     "set": {
+      "heat": 1
+     },
+     "dur": 1.2,
+     "cam": {
+      "ids": [
+       "boiler"
+      ],
+      "pad": 1.25
+     }
+    },
+    {
+     "word": "الحرارة",
+     "part": "thermo",
+     "to": [
+      338,
+      -452
+     ],
+     "dur": 0.6,
+     "sound": "slide",
+     "noCam": true
+    },
+    {
+     "word": "وتسعين",
+     "part": "thermo",
+     "set": {
+      "value": 93
+     },
+     "dur": 1.2,
+     "sound": null,
+     "hud": {
+      "icon": "temp",
+      "from": 100,
+      "to": 93,
+      "unit": "درجة"
+     },
+     "cam": {
+      "ids": [
+       "boiler",
+       "thermo"
+      ],
+      "pad": 1.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "الرأس والقبضة",
+   "place": "camp",
+   "say": "تحت الغلّاية نركّب الرأس. ونجيب القبضة فيها البن المطحون، نكبسه بالمكبس لين يصير مستوي، ونقفلها في الرأس.",
+   "events": [
+    {
+     "word": "الراس",
+     "part": "group",
+     "in": "rise",
+     "h": 220,
+     "sound": "click",
+     "cam": {
+      "ids": [
+       "group",
+       "boiler"
+      ],
+      "pad": 1.25
+     }
+    },
+    {
+     "word": "القبضة",
+     "part": "portafilter",
+     "in": "slide",
+     "from": "right",
+     "cam": {
+      "ids": [
+       "portafilter",
+       "group"
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "word": "بالمكبس",
+     "part": "tamper",
+     "in": "lower",
+     "h": 420,
+     "noCam": true
+    },
+    {
+     "word": "مستوي",
+     "part": "tamper",
+     "set": {
+      "press": 1
+     },
+     "dur": 0.22,
+     "sound": "tamp",
+     "noCam": true
+    },
+    {
+     "word": "مستوي",
+     "part": "portafilter",
+     "set": {
+      "press": 1
+     },
+     "dur": 0.22,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "مستوي",
+     "part": "tamper",
+     "out": "lift",
+     "after": 0.55,
+     "dur": 0.45,
+     "sound": null
+    },
+    {
+     "word": "ونقفلها",
+     "part": "portafilter",
+     "to": [
+      170,
+      -266
+     ],
+     "dur": 0.42,
+     "ease": "out",
+     "sound": "click",
+     "cam": {
+      "ids": [
+       "group",
+       "boiler",
+       "portafilter"
+      ],
+      "pad": 1.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "الشوت",
+   "place": "camp",
+   "hold": 0.6,
+   "say": "نحط الفنجال تحت، والموية الحارة تنعصر في البن بضغط تسعة بار. وينزل الإسبريسو بكريمته، في خمسة وعشرين ثانية بس.",
+   "events": [
+    {
+     "word": "نحط",
+     "part": "tray",
+     "in": "slide",
+     "from": "left",
+     "key": false
+    },
+    {
+     "word": "الفنجال",
+     "part": "cup",
+     "in": "drop",
+     "h": 500,
+     "cam": {
+      "ids": [
+       "cup",
+       "portafilter",
+       "group"
+      ],
+      "pad": 1.35
+     }
+    },
+    {
+     "word": "الحارة",
+     "part": "pump",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.5,
+     "noCam": true
+    },
+    {
+     "word": "الحارة",
+     "part": "pipe1",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.4,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "الحارة",
+     "part": "pipe3",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.4,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "تنعصر",
+     "part": "group",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.3,
+     "sound": "flow",
+     "noCam": true
+    },
+    {
+     "word": "تنعصر",
+     "part": "portafilter",
+     "set": {
+      "wet": 1
+     },
+     "dur": 1.6,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "تسعة",
+     "part": "gauge",
+     "set": {
+      "value": 9,
+      "live": 1
+     },
+     "dur": 1.0,
+     "sound": null,
+     "hud": {
+      "icon": "gauge",
+      "from": 1,
+      "to": 9,
+      "unit": "بار",
+      "until": 2.2
+     },
+     "cam": {
+      "ids": [
+       "gauge",
+       "pipe3"
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "word": "وينزل",
+     "part": "portafilter",
+     "set": {
+      "pour": 1
+     },
+     "dur": 0.4,
+     "cam": {
+      "ids": [
+       "cup",
+       "portafilter",
+       "group"
+      ],
+      "pad": 1.15
+     }
+    },
+    {
+     "word": "وينزل",
+     "part": "cup",
+     "set": {
+      "level": 0.85
+     },
+     "dur": 4.2,
+     "ease": "linear",
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "خمسة",
+     "hud": {
+      "icon": "time",
+      "from": 1,
+      "to": 25,
+      "unit": "ثانية"
+     },
+     "dur": 2.4,
+     "sound": "click"
+    },
+    {
+     "word": "بس",
+     "part": "portafilter",
+     "set": {
+      "pour": 0
+     },
+     "dur": 0.5,
+     "after": 0.5,
+     "sound": "click",
+     "noCam": true
+    },
+    {
+     "word": "بس",
+     "part": "group",
+     "set": {
+      "flow": 0
+     },
+     "dur": 0.4,
+     "after": 0.5,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "بس",
+     "part": "pump",
+     "set": {
+      "spin": 0
+     },
+     "dur": 0.5,
+     "after": 0.5,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "بس",
+     "part": "pipe1",
+     "set": {
+      "flow": 0
+     },
+     "dur": 0.4,
+     "after": 0.5,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "بس",
+     "part": "pipe3",
+     "set": {
+      "flow": 0
+     },
+     "dur": 0.4,
+     "after": 0.5,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "بس",
+     "part": "cup",
+     "set": {
+      "steam": 0.6
+     },
+     "dur": 1.0,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "ذراع البخار",
+   "place": "camp",
+   "say": "وللحليب، نجيب إبريق ونركّب ذراع البخار. يدخل في الحليب، يلفّه ويرغّيه، لين يصير رغوة ناعمة.",
+   "events": [
+    {
+     "word": "ابريق",
+     "part": "jug",
+     "in": "slide",
+     "from": "right",
+     "cam": {
+      "ids": [
+       "jug",
+       "cup"
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "word": "ذراع",
+     "part": "wand",
+     "in": "swing",
+     "angle": -95,
+     "cam": {
+      "ids": [
+       "wand",
+       "jug",
+       "boiler"
+      ],
+      "pad": 1.2
+     }
+    },
+    {
+     "word": "يلفه",
+     "part": "jug",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.4,
+     "sound": "froth",
+     "cam": {
+      "ids": [
+       "jug"
+      ],
+      "pad": 1.5
+     }
+    },
+    {
+     "word": "ويرغيه",
+     "part": "jug",
+     "set": {
+      "froth": 0.6
+     },
+     "dur": 1.4,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "رغوة",
+     "part": "jug",
+     "set": {
+      "froth": 1
+     },
+     "dur": 0.8,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "ناعمة",
+     "part": "jug",
+     "set": {
+      "spin": 0
+     },
+     "dur": 0.8,
+     "after": 0.3,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "نقفل الجسم",
+   "place": "camp",
+   "hold": 0.5,
+   "say": "آخر شي، نقفل الجسم عليها كلها، ونخلي الغلّاية باينة.",
+   "events": [
+    {
+     "word": "نقفل",
+     "part": "shell",
+     "set": {
+      "close": 0.63
+     },
+     "dur": 0.38,
+     "sound": "panel",
+     "shake": 3,
+     "cam": {
+      "ids": [
+       "boiler",
+       "tank",
+       "pump",
+       "jug",
+       "portafilter",
+       "gauge"
+      ],
+      "pad": 1.08
+     }
+    },
+    {
+     "word": "الجسم",
+     "part": "shell",
+     "set": {
+      "close": 0.85
+     },
+     "dur": 0.3,
+     "sound": "panel",
+     "noCam": true
+    },
+    {
+     "word": "كلها",
+     "part": "shell",
+     "set": {
+      "close": 1
+     },
+     "dur": 0.3,
+     "sound": "panel",
+     "shake": 3,
+     "noCam": true
+    },
+    {
+     "word": "باينة",
+     "part": "boiler",
+     "set": {
+      "steam": 0.5
+     },
+     "dur": 0.6,
+     "sound": "steam",
+     "cam": {
+      "ids": [
+       "boiler"
+      ],
+      "pad": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "المكينة كاملة",
+   "place": "majlis",
+   "say": "وهذي هي المكينة، في زاوية المجلس، جنب الدلّة اللي بدت منها الحكاية كلها.",
+   "events": [
+    {
+     "at": 0,
+     "part": "dallah",
+     "set": {
+      "lidOff": 0,
+      "plug": 0,
+      "open": 0,
+      "boil": 0,
+      "steam": 0.5,
+      "heat": 0
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "at": 0,
+     "part": "cup",
+     "set": {
+      "steam": 0.6
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "المكينة",
+     "sound": "chime",
+     "noCam": true
+    },
+    {
+     "word": "الدلة",
+     "part": "dallah",
+     "set": {
+      "steam": 0.9
+     },
+     "dur": 0.5,
+     "sound": "steam",
+     "cam": {
+      "ids": [
+       "dallah",
+       "jug"
+      ],
+      "pad": 1.5
+     }
+    }
+   ]
+  }
+ ],
+ "fact": {
+  "say": "تدري إن الإسبريسو ينعصر بضغط حوالي تسعة بار؟ يعني تقريبًا تسع أضعاف ضغط الهوا اللي حولك.",
+  "card": {
+   "lines": [
+    [
+     {
+      "t": "تدري؟"
+     }
+    ],
+    [
+     {
+      "t": "٩ بار",
+      "y": true
+     }
+    ],
+    [
+     {
+      "t": "تسع أضعاف ضغط الهوا"
+     }
+    ]
+   ],
+   "value": 9,
+   "from": 1,
+   "max": 12,
+   "unit": "بار"
+  },
+  "events": [
+   {
+    "word": "تسعة",
+    "sound": "chime",
+    "noCam": true
+   }
+  ],
+  "text": "تدري؟ الإسبريسو ينعصر بضغط حوالي ٩ بار، يعني تقريبًا تسع أضعاف ضغط الهوا اللي حولك",
+  "sources": [
+   "https://coffeetower.pages.dev/coffee/espresso-extraction",
+   "https://www.home-barista.com/espresso-guide-better-extractions.html",
+   "https://gcrmag.com/nuova-simonelli-and-camerino-universitys-exact-extractions/"
+  ]
+ },
+ "question": {
+  "say": "وش تبينا نحوّل الجاي؟",
+  "lines": [
+   [
+    {
+     "t": "وش تبينا"
+    }
+   ],
+   [
+    {
+     "t": "نحول الجاي؟",
+     "y": true
+    }
+   ]
+  ],
+  "frame": "all",
+  "pad": 1.06
+ },
+ "pinned": "وش تبينا نحوّل الجاي؟",
+ "description": [
+  "من دلة على الجمر، لين مكينة قهوة كاملة",
+  "كل قطعة لها سبب، وكل مرحلة توصلك للي بعدها"
+ ],
+ "cover": {
+  "stage": 8,
+  "u": 0.92,
+  "words": [
+   {
+    "t": "من دلة"
+   },
+   {
+    "t": "لمكينة قهوة",
+    "y": true
+   }
+  ],
+  "y": 0.11,
+  "rect": [
+   0.04,
+   0.3,
+   0.96,
+   0.84
+  ]
+ },
+ "figure": {
+  "look": {
+   "kind": "thobe"
+  },
+  "scale": 1.15,
+  "scene": "majlis",
+  "keys": [
+   {
+    "stage": 9,
+    "at": 0,
+    "x": 935,
+    "pose": "idle",
+    "expr": "calm",
+    "dir": -1
+   },
+   {
+    "stage": 9,
+    "word": "المكينة",
+    "x": 935,
+    "pose": "point",
+    "expr": "happy",
+    "dir": -1
+   },
+   {
+    "stage": 9,
+    "word": "الدلة",
+    "x": 935,
+    "pose": "idle",
+    "expr": "warm",
+    "dir": -1,
+    "nod": true
+   },
+   {
+    "block": "q",
+    "word": "وش",
+    "x": 935,
+    "pose": "shrug",
+    "expr": "curious",
+    "dir": -1
+   }
+  ]
+ }
+}

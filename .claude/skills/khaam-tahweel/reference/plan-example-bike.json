@@ -1,0 +1,701 @@
+{
+ "title": "كيف السيكل يتحول إلى دباب؟",
+ "dialect": "سعودي",
+ "length": "قصير",
+ "voice": "designed",
+ "music": true,
+ "hook": [
+  [
+   {
+    "t": "كيف السيكل يتحول"
+   }
+  ],
+  [
+   {
+    "t": "إلى"
+   },
+   {
+    "t": "دباب؟",
+    "y": true
+   }
+  ]
+ ],
+ "places": [
+  {
+   "id": "road",
+   "place": "street"
+  },
+  {
+   "id": "night",
+   "place": "street",
+   "tone": "night"
+  }
+ ],
+ "parts": {
+  "wheelR": {
+   "kind": "wheel",
+   "x": -270,
+   "y": 0,
+   "w": 300,
+   "spokes": 12,
+   "z": 2
+  },
+  "wheelF": {
+   "kind": "wheel",
+   "x": 290,
+   "y": 0,
+   "w": 300,
+   "spokes": 12,
+   "z": 2
+  },
+  "chain": {
+   "kind": "belt",
+   "x": 0,
+   "y": 0,
+   "from": [
+    -270,
+    -150
+   ],
+   "to": [
+    -20,
+    -160
+   ],
+   "r1": 26,
+   "r2": 40,
+   "z": 3,
+   "cam": false
+  },
+  "frame": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     -270,
+     -150
+    ],
+    [
+     -70,
+     -385
+    ],
+    [
+     210,
+     -395
+    ],
+    [
+     -20,
+     -165
+    ],
+    [
+     -270,
+     -150
+    ]
+   ],
+   "r": 11,
+   "mat": "red",
+   "collars": false,
+   "z": 4
+  },
+  "fork": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     215,
+     -432
+    ],
+    [
+     290,
+     -150
+    ]
+   ],
+   "r": 10,
+   "mat": "dark",
+   "collars": false,
+   "z": 4
+  },
+  "crank": {
+   "kind": "gear",
+   "x": -20,
+   "y": -120,
+   "w": 80,
+   "teeth": 14,
+   "z": 5
+  },
+  "seat": {
+   "kind": "seat",
+   "x": -72,
+   "y": -385,
+   "w": 150,
+   "z": 6
+  },
+  "bars": {
+   "kind": "handle",
+   "x": 215,
+   "y": -432,
+   "w": 110,
+   "z": 6
+  },
+  "chain2": {
+   "kind": "belt",
+   "x": 0,
+   "y": 0,
+   "from": [
+    -270,
+    -150
+   ],
+   "to": [
+    145,
+    -239
+   ],
+   "r1": 20,
+   "r2": 16,
+   "z": 1,
+   "cam": false
+  },
+  "motor": {
+   "kind": "motor",
+   "x": 70,
+   "y": -190,
+   "w": 150,
+   "h": 100,
+   "z": 7
+  },
+  "tank": {
+   "kind": "tank",
+   "x": 75,
+   "y": -392,
+   "w": 190,
+   "h": 78,
+   "mat": "red",
+   "z": 8
+  },
+  "hose": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     120,
+     -392
+    ],
+    [
+     128,
+     -330
+    ],
+    [
+     100,
+     -292
+    ]
+   ],
+   "r": 6,
+   "mat": "dark",
+   "liquid": "fuel",
+   "collars": false,
+   "z": 6
+  },
+  "exhaust": {
+   "kind": "pipe",
+   "x": 0,
+   "y": 0,
+   "path": [
+    [
+     0,
+     -215
+    ],
+    [
+     -110,
+     -110
+    ],
+    [
+     -330,
+     -105
+    ],
+    [
+     -420,
+     -130
+    ]
+   ],
+   "r": 12,
+   "mat": "steel",
+   "z": 8
+  },
+  "lamp": {
+   "kind": "light",
+   "x": 262,
+   "y": -400,
+   "w": 56,
+   "z": 7
+  },
+  "speedo": {
+   "kind": "gauge",
+   "x": 205,
+   "y": -470,
+   "w": 84,
+   "stem": 18,
+   "max": 12,
+   "plain": true,
+   "z": 9,
+   "state": {
+    "value": 0
+   }
+  }
+ },
+ "stages": [
+  {
+   "name": "السيكل",
+   "place": "road",
+   "say": "هذا سيكل عادي. تدوّس البدّالات، والجنزير يلف الكفر اللي ورا، والسيكل يمشي. بس لو المشوار طويل، رجولك تتعب قبل ما توصل. طيب، لو خلّينا شي ثاني يدوّس بدالك؟",
+   "frame0": {
+    "ids": [
+     "wheelR",
+     "wheelF",
+     "frame",
+     "seat",
+     "bars"
+    ],
+    "pad": 1.1
+   },
+   "events": [
+    {
+     "at": 0,
+     "part": "wheelR",
+     "set": {
+      "spin": 0.6
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "at": 0,
+     "part": "wheelF",
+     "set": {
+      "spin": 0.6
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "at": 0,
+     "part": "crank",
+     "set": {
+      "spin": 0.5
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "at": 0,
+     "part": "chain",
+     "set": {
+      "spin": 0.5
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "والجنزير",
+     "part": "chain",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.4,
+     "sound": "click",
+     "key": true,
+     "cam": {
+      "ids": [
+       "crank",
+       "wheelR",
+       "chain"
+      ],
+      "pad": 1.3
+     }
+    },
+    {
+     "word": "تتعب",
+     "part": "wheelR",
+     "set": {
+      "spin": 0.15
+     },
+     "dur": 1.2,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "تتعب",
+     "part": "wheelF",
+     "set": {
+      "spin": 0.15
+     },
+     "dur": 1.2,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "تتعب",
+     "part": "crank",
+     "set": {
+      "spin": 0.1
+     },
+     "dur": 1.2,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "تتعب",
+     "part": "chain",
+     "set": {
+      "spin": 0.1
+     },
+     "dur": 1.2,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "المحرك",
+   "place": "road",
+   "say": "نجيب محرك بنزين صغير، ونثبّته داخل الهيكل تحت الكرسي. المحرك يلف عمود صغير بسرعة.",
+   "events": [
+    {
+     "word": "محرك",
+     "part": "motor",
+     "in": "drop",
+     "h": 800,
+     "shake": 3
+    },
+    {
+     "word": "يلف",
+     "part": "motor",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.4,
+     "cam": {
+      "ids": [
+       "motor"
+      ],
+      "pad": 1.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "جنزير المحرك",
+   "place": "road",
+   "say": "نركّب جنزير ثاني من المحرك للكفر اللي ورا. يشتغل المحرك، والجنزير يلف، والكفر يلف لحاله بدون ما تدوّس.",
+   "events": [
+    {
+     "word": "جنزير",
+     "part": "chain2",
+     "in": "pop",
+     "sound": "click",
+     "cam": {
+      "ids": [
+       "motor",
+       "wheelR"
+      ],
+      "pad": 1.25
+     }
+    },
+    {
+     "word": "يلف",
+     "part": "chain2",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.4,
+     "noCam": true
+    },
+    {
+     "word": "والكفر",
+     "part": "wheelR",
+     "set": {
+      "spin": 1.4
+     },
+     "dur": 0.6,
+     "sound": null,
+     "cam": {
+      "ids": [
+       "wheelR",
+       "wheelF",
+       "frame"
+      ],
+      "pad": 1.12
+     }
+    },
+    {
+     "word": "والكفر",
+     "part": "wheelF",
+     "set": {
+      "spin": 1.4
+     },
+     "dur": 0.6,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "خزان البنزين",
+   "place": "road",
+   "say": "بس المحرك يبي بنزين. نركّب خزان فوق الهيكل، ونمد منه لي رفيع للمحرك. البنزين ينزل بالجاذبية، بدون مضخة.",
+   "events": [
+    {
+     "word": "خزان",
+     "part": "tank",
+     "in": "drop",
+     "h": 600
+    },
+    {
+     "word": "لي",
+     "part": "hose",
+     "in": "draw",
+     "pre": 0.3,
+     "cam": {
+      "ids": [
+       "tank",
+       "hose",
+       "motor"
+      ],
+      "pad": 1.4
+     }
+    },
+    {
+     "word": "ينزل",
+     "part": "hose",
+     "set": {
+      "flow": 1
+     },
+     "dur": 0.5,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "الشكمان",
+   "place": "road",
+   "say": "والمحرك لما يحرق البنزين يطلع دخان حار، فنركّب شكمان، ماسورة تطلّع الدخان لورا بعيد عنك.",
+   "events": [
+    {
+     "word": "شكمان",
+     "part": "exhaust",
+     "in": "draw",
+     "pre": 0.4,
+     "cam": {
+      "ids": [
+       "exhaust",
+       "motor",
+       "wheelR"
+      ],
+      "pad": 1.2
+     }
+    },
+    {
+     "word": "لورا",
+     "part": "exhaust",
+     "set": {
+      "steam": 1
+     },
+     "dur": 0.5,
+     "sound": "hiss",
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "الليت والعداد",
+   "place": "road",
+   "say": "وقدام، نركّب ليت عشان تشوف بالليل، وعداد سرعة على السكان. نزيد البنزين، والعداد يوصل ستين كيلو بالساعة.",
+   "events": [
+    {
+     "word": "ليت",
+     "part": "lamp",
+     "in": "pop"
+    },
+    {
+     "word": "تشوف",
+     "part": "lamp",
+     "set": {
+      "on": 1
+     },
+     "dur": 0.3,
+     "sound": "click",
+     "noCam": true
+    },
+    {
+     "word": "وعداد",
+     "part": "speedo",
+     "in": "drop",
+     "h": 400
+    },
+    {
+     "word": "ستين",
+     "part": "speedo",
+     "set": {
+      "value": 10,
+      "live": 1
+     },
+     "dur": 1.4,
+     "sound": null,
+     "hud": {
+      "icon": "gauge",
+      "from": 1,
+      "to": 60,
+      "unit": "كيلو بالساعة"
+     },
+     "cam": {
+      "ids": [
+       "speedo",
+       "bars",
+       "lamp"
+      ],
+      "pad": 1.6
+     }
+    },
+    {
+     "word": "ستين",
+     "part": "wheelR",
+     "set": {
+      "spin": 2.2
+     },
+     "dur": 1.4,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "ستين",
+     "part": "wheelF",
+     "set": {
+      "spin": 2.2
+     },
+     "dur": 1.4,
+     "sound": null,
+     "noCam": true
+    }
+   ]
+  },
+  {
+   "name": "الدباب كامل",
+   "place": "night",
+   "say": "وهذا هو الدباب كامل. نفس السيكل اللي بدينا فيه، بس صار يمشي لحاله.",
+   "events": [
+    {
+     "at": 0,
+     "part": "lamp",
+     "set": {
+      "on": 1
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "at": 0,
+     "part": "exhaust",
+     "set": {
+      "steam": 0.7
+     },
+     "dur": 0,
+     "sound": null,
+     "noCam": true
+    },
+    {
+     "word": "الدباب",
+     "part": "motor",
+     "set": {
+      "spin": 1
+     },
+     "dur": 0.3,
+     "sound": null,
+     "cam": {
+      "ids": "all",
+      "pad": 1.1
+     }
+    }
+   ]
+  }
+ ],
+ "fact": {
+  "say": "تدري إن أول دباب في العالم انصنع سنة ألف وثمانمية وخمسة وثمانين، وهيكله كان من خشب؟",
+  "card": {
+   "lines": [
+    [
+     {
+      "t": "تدري؟"
+     }
+    ],
+    [
+     {
+      "t": "سنة ١٨٨٥",
+      "y": true
+     }
+    ],
+    [
+     {
+      "t": "أول دباب هيكله من خشب"
+     }
+    ]
+   ],
+   "part": {
+    "kind": "wheel",
+    "w": 560,
+    "spokes": 12
+   }
+  },
+  "text": "تدري؟ أول دباب في العالم انصنع سنة ١٨٨٥، وهيكله كان من خشب",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daimler_Reitwagen",
+   "https://group.mercedes-benz.com/company/tradition/company-history/1885-1886.html"
+  ]
+ },
+ "question": {
+  "say": "وش تبينا نحوّل الجاي؟",
+  "lines": [
+   [
+    {
+     "t": "وش تبينا"
+    }
+   ],
+   [
+    {
+     "t": "نحول الجاي؟",
+     "y": true
+    }
+   ]
+  ],
+  "frame": "all",
+  "pad": 1.06
+ },
+ "pinned": "وش تبينا نحوّل الجاي؟",
+ "description": [
+  "من سيكل عادي، لين دباب يمشي لحاله",
+  "كل قطعة لها سبب، وكل مرحلة توصلك للي بعدها"
+ ],
+ "cover": {
+  "stage": 6,
+  "u": 0.95,
+  "words": [
+   {
+    "t": "من سيكل"
+   },
+   {
+    "t": "لدباب",
+    "y": true
+   }
+  ],
+  "y": 0.11,
+  "rect": [
+   0.04,
+   0.3,
+   0.96,
+   0.84
+  ]
+ }
+}
