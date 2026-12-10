@@ -13,6 +13,9 @@ mixes the sound with **ffmpeg**. Nothing here needs a GPU, an API key, or a vide
 
 Plan: `مشاريع/كيف الفانوس يتحول إلى إشارة مرور/الخطة.json`
 
+**Built and verified on the runner** — 1080×1920, 30 fps, 43.78 s, 9.8 MB, whole job 2 m 43 s,
+`blank_frames 0`, `lufs -14.4`, `cues_in_words 0`. Numbers and the gotchas: [RECIPE.md](RECIPE.md).
+
 | Stage | The part it adds | The problem it solves |
 |---|---|---|
 | 1 الفانوس | — | one oil lantern, one colour, no system |
@@ -51,6 +54,7 @@ this repo exists.
 .claude/skills/khaam-tahweel/   the skill, unmodified (kit, fonts, scripts, reference)
 مشاريع/<العنوان>/الخطة.json      the film's plan
 جاهز/<العنوان>/                 built films (artifact, not committed)
+RECIPE.md                       what worked, what broke, timings, kit pitfalls
 ```
 
 The skill is the author's work, licensed as in `.claude/skills/khaam-tahweel/LICENSE.md`.
